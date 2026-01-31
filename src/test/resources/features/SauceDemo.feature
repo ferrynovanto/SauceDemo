@@ -1,4 +1,4 @@
-Feature: Add to Cart Items from SauceDemo Website
+Feature: Regression on the SauceDemo Website
 
   Background:
     Given user login into the SauceDemo website with valid credentials

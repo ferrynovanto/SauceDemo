@@ -30,6 +30,6 @@ public class CartSteps {
   public void userMaySeeTheItemNameAsOneOfTheProducts(String productName) {
     assertThat("The Cart does not contain product name of " + productName,
         cartPage.isProductAtCartPage(productName),
-        equalTo(false));
+        equalTo(true));
   }
 }
