@@ -196,17 +196,10 @@ Example Usage:
 
 ```text
   @Regression @About
-  Scenario Outline: User is able to Access the About Page
-    Given user login into the SauceDemo website with '<username>' username and '<password>' password
-    Then user is in the login state of the SauceDemo website
-
+  Scenario: User is able to Access the About Page
     When user clicks the hamburger menu
     And user clicks the About button
     Then user is at the 'saucelabs.com' page
-
-    Examples:
-      | username      | password     |
-      | standard_user | secret_sauce |
 ```
 
 Specify your @Tags needed through the: **src/test/java/runners/CucumberRunner.java** if you want to
@@ -216,7 +209,7 @@ run the test by Run/Debug Configuration
 @CucumberOptions(
     features = "src/test/resources/features",
     glue = {"steps", "hooks"},
-    tags = "@Regression",
+    tags = "@About",
     plugin = {
         "pretty",
         "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"
@@ -224,3 +217,7 @@ run the test by Run/Debug Configuration
     monochrome = true
 )
 ```
+---
+#### Created by: Ferry Novanto
+#### Purpose: Technical Assessment
+#### Date: January 2026
