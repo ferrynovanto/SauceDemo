@@ -31,7 +31,7 @@ public class ProductSteps {
 
   @And("user may see the {string} in the Cart icon")
   public void userMaySeeTheExpectedQuantityInTheCartIcon(String quantity) {
-    assertThat("The quantity does not match with the requirement",
+    assertThat("The quantity does not match with the requirement, which is " + quantity,
         productPage.isProductQtyMatch(quantity),
         equalTo(true));
   }

@@ -1,5 +1,6 @@
 package hooks;
 
+import config.EnvConfig;
 import io.cucumber.java.After;
 import io.cucumber.java.Before;
 import io.cucumber.java.Scenario;
@@ -12,7 +13,7 @@ public class Hooks {
   @Before
   public void setup() {
     DriverManager.initDriver();
-    DriverManager.getDriver().get("https://www.saucedemo.com/");
+    DriverManager.getDriver().get(EnvConfig.getOrDefault("BASE_URL", "https://www.saucedemo.com"));
   }
 
   @After

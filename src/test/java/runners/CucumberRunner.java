@@ -8,7 +8,7 @@ import org.testng.annotations.Test;
 @CucumberOptions(
     features = "src/test/resources/features",
     glue = {"steps", "hooks"},
-    tags = "@Regression",
+    //tags = "@Regression",
     plugin = {
         "pretty",
         "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"
