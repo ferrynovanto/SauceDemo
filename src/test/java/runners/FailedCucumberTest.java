@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 
 @Test
 @CucumberOptions(
-    features = "src/test/resources/features",
+    features = "@target/rerun.txt",
     glue = {"steps", "hooks"},
     //tags = "@Regression",
     plugin = {
@@ -15,5 +15,5 @@ import org.testng.annotations.Test;
     },
     monochrome = true
 )
-public class CucumberRunner extends AbstractTestNGCucumberTests {
+public class FailedCucumberTest extends AbstractTestNGCucumberTests {
 }

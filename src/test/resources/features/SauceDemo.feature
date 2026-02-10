@@ -23,4 +23,4 @@ Feature: Regression on the SauceDemo Website
   Scenario: User is able to Access the About Page
     When user clicks the hamburger menu
     And user clicks the About button
-    Then user is at the 'saucelabs.com' page
+    Then user is at the 'saucelabs2.com' page

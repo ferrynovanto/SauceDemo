@@ -1,5 +1,6 @@
 package utils;
 
+import org.openqa.selenium.PageLoadStrategy;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
@@ -46,6 +47,7 @@ public class DriverManager {
         cOptions.addArguments("--disable-notifications");
         cOptions.addArguments(
             "--disable-features=AutofillServerCommunication,PasswordManagerRedesign,PasswordLeakDetection,PasswordManagerOnboarding,SafetyCheck,ChromePasswordManagerUI");
+        cOptions.setPageLoadStrategy(PageLoadStrategy.EAGER);
         Map<String, Object> prefs = new HashMap<>();
         prefs.put("credentials_enable_service", false);
         prefs.put("profile.password_manager_enabled", false);

@@ -1,20 +1,20 @@
 package steps;
 
+import base.BaseSteps;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pages.ProductPage;
-import utils.DriverManager;
 
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
 
-public class ProductSteps {
+public class ProductSteps extends BaseSteps {
   ProductPage productPage;
 
   public ProductSteps() {
-    productPage = new ProductPage(DriverManager.getDriver());
+    productPage = new ProductPage();
   }
 
   @Given("user clicks the Add to Cart button for item {string}")
